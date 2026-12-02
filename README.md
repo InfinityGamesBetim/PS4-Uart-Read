@@ -66,7 +66,7 @@ Quando a UART fica em branco, a NOR (sem a flag de UART) é marcada na placa:
 
 * **Slim:** completo (mapa DCT da wiki repair.wiki, "Playstation 4 Fault finding with UART").
 * **Pro:** mesmo mapa de blocos do Slim; RAM, APU, SYSCON, NOR e cristal marcados.
-* **Fat:** blocos invertidos em relação ao Slim (0/1 à direita, 6/7 à esquerda); RAM (16 chips), APU, SYSCON, NOR e cristal marcados.
+* **Fat:** mesmo padrão do Slim (0/1 no canto inferior esquerdo, confirmado na bancada; os demais blocos seguem o padrão e faltam conferir); RAM (16 chips), APU, SYSCON, NOR e cristal marcados.
 * Ainda **não foi testado com uma placa real**, só com logs de exemplo. Se algo estiver marcado no lugar errado, abra uma *issue*.
 
 ---
